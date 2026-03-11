@@ -1,0 +1,29 @@
+// This header file contains a list of user setup files and defines which one
+// the compiler uses when the IDE performs a Verify/Compile or Upload.
+//
+// Users can create configurations for different boards and TFT displays.
+// This makes selecting between hardware setups easy by "uncommenting" one line.
+
+// The advantage of this hardware configuration method is that the examples
+// provided with the library should work with immediately without any other
+// changes being needed. It also improves the portability of users sketches to
+// other hardware configurations and compatible libraries.
+
+#ifndef USER_SETUP_LOADED //  Lets PlatformIO users define settings in
+                          //  platformio.ini, see notes in "Tools" folder.
+
+///////////////////////////////////////////////////////
+//   User configuration selection lines are below    //
+///////////////////////////////////////////////////////
+
+// Only ONE line below should be uncommented to define your setup.  Add extra
+// lines and files as needed.
+
+// #include <User_Setup.h> // Default setup is root library folder
+
+// #include <User_Setups/Setup205_ESP32_TouchDown_S3.h>     // Setup file for
+// the ESP32 TouchDown S3 based on ILI9488 480 x 320 TFT
+
+#include <User_Setups/Setup206_LilyGo_T_Display_S3.h> // For the LilyGo T-Display S3
+
+#endif // USER_SETUP_LOADED

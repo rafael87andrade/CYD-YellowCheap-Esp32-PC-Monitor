@@ -1,0 +1,44 @@
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Arduino IDE junk
+build/
+*.elf
+*.bin
+*.map
+*.hex
+*.lst
+*.o
+
+# IDEs settings
+.vscode/
+.idea/
+.project
+.settings/
+.clangd/
+.agent/
+
+# Project specifics
+*.log
+stitch_design.html
+
+# --- SECURITY ---
+# Ignore local secrets
+Dashboard/secrets.h
+config.py
+
+# Keep these templates tracked
+!Dashboard/secrets.h.template
+!config.py.template

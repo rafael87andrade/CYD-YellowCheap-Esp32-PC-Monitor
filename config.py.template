@@ -1,0 +1,13 @@
+# --- CONFIGURATION (TEMPLATE - Replace with your own metrics) ---
+# ESP32 IP Address (Static IP configured in firmware)
+ESP_IP = "192.168.15.20" 
+UDP_PORT = 4210
+UPDATE_INTERVAL = 1  # Seconds
+
+# --- WEATHER (OpenWeatherMap) ---
+# Get a free key at https://openweathermap.org/
+OPENWEATHER_API_KEY = "YOUR_OPENWEATHER_KEY" 
+CITY = "Belo Horizonte,BR"
+
+# --- MEDIA SETTINGS ---
+ENABLE_MEDIA_CONTROL = True

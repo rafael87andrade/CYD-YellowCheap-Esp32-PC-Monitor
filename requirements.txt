@@ -1,0 +1,9 @@
+psutil
+GPUtil
+requests
+wmi
+pywin32
+winrt-Windows.Media.Control
+winrt-Windows.Foundation
+winrt-Windows.Storage.Streams
+asyncio

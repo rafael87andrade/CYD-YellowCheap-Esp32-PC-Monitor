@@ -1,0 +1,39 @@
+CompileFlags:
+  Add: 
+    - -xc++
+    - -DARDUINO=10805
+    - -DESP32
+    - -DARDUINO_ARCH_ESP32
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/cores/esp32
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/variants/esp32
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp-x32/2511/lib/gcc/xtensa-esp-elf/14.2.0/include
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.7/include/esp_common/include
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.7/include/esp_wifi/include
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.7/include/esp_event/include
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.7/include/esp_netif/include
+    - -isystem
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/tools/esp32-libs/3.3.7/include/esp_timer/include
+    - -I
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/WiFi/src
+    - -I
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/WebServer/src
+    - -I
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/ESPmDNS/src
+    - -I
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/FS/src
+    - -I
+    - C:/Users/admin/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/SPI/src
+    - -I
+    - C:/Users/admin/Documents/Arduino/libraries/TFT_eSPI
+    - -I
+    - C:/Users/admin/Documents/Arduino/libraries/XPT2046_Touchscreen
+  CompilationDatabase: "."
+Diagnose:
+  UnusedIncludes: None
